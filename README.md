@@ -1,4 +1,4 @@
-# tp-comparable-comparator
+# TP N6 - Comparable-Comparator
 
 TP de Programación III (UNLaR) — Ordenamiento de objetos: `Comparable`, `Comparator` y polimorfismo en acción, sobre el dominio `Estudiante`.
 
